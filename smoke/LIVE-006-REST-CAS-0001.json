@@ -1,0 +1,11 @@
+{
+  "schema": "jarvis-trust-anchor-cas-probe/v1",
+  "scope": "LIVE-006 synthetic CAS probe only",
+  "sequence": 2,
+  "previousAnchorCommit": "ffb6e6d2be2f389886592a9f2fc8841fd8ca6ad7",
+  "syntheticPayloadSha256": "033aaa40cf4bd35113ad0afcb2543b3d7d5129e7539c41685ee90bdec1450501",
+  "containsSecrets": false,
+  "containsPrivatePilotData": false,
+  "modelCalls": 0,
+  "production": false
+}

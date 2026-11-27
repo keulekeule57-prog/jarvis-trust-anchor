@@ -1,0 +1,11 @@
+{
+  "schema": "jarvis-trust-anchor-checkpoint/v1",
+  "scope": "LIVE-004 synthetic connector smoke test; non-production",
+  "sequence": 1,
+  "previousAnchorCommit": "65535feca6d396c28eb131f8acea4e5645506974",
+  "syntheticPayloadSha256": "313f4a71549ea2553fe5344d98907ba89bc0dfed3756e01b1b12b27205a357e9",
+  "containsSecrets": false,
+  "containsPrivatePilotData": false,
+  "modelCalls": 0,
+  "production": false
+}
